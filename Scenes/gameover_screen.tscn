@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://df7vc0yr7stqv"]
+
+[ext_resource type="Script" uid="uid://djvvifyp63d8g" path="res://Scenes/gameover_screen.gd" id="1_tej7u"]
+
+[node name="Gameover screen" type="Node2D" unique_id=809599608]
+script = ExtResource("1_tej7u")
+
+[node name="Retry" type="Button" parent="." unique_id=1391674303]
+offset_left = 418.0
+offset_top = 98.0
+offset_right = 759.0
+offset_bottom = 296.0
+text = "Retry"
+metadata/_edit_use_anchors_ = true
+
+[node name="Quit" type="Button" parent="." unique_id=1561844056]
+offset_left = 461.0
+offset_top = 361.0
+offset_right = 709.0
+offset_bottom = 513.0
+text = "Quit
+"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Retry" to="." method="_on_retry_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]

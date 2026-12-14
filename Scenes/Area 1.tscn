@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cwfc8be7itiwr"]
+
+[ext_resource type="Script" uid="uid://3umtsp3xu72w" path="res://Scenes/area_1.gd" id="1_f4gr2"]
+[ext_resource type="PackedScene" uid="uid://brra1sedn0m0" path="res://Overlay.tscn" id="2_ptg4b"]
+[ext_resource type="Texture2D" uid="uid://bsucykfsk8drg" path="res://Sprites/Arrows/CT11Rightarrow.png" id="4_4jgvp"]
+[ext_resource type="Texture2D" uid="uid://c1s5y0ouw23gs" path="res://Sprites/Arrows/CT11Uparrow.png" id="5_nma8j"]
+[ext_resource type="Texture2D" uid="uid://d2c674gck1yeh" path="res://Sprites/Arrows/CT11Rightarrowpressed.png" id="5_xgdg3"]
+[ext_resource type="Texture2D" uid="uid://fo5okvstq0w2" path="res://Sprites/Arrows/CT11Uparrowpressed.png" id="6_ptg4b"]
+[ext_resource type="Texture2D" uid="uid://dfmhsh60q3arp" path="res://Sprites/Arrows/CT11Rightarrowhover.png" id="6_tytpm"]
+[ext_resource type="Texture2D" uid="uid://ch8pdfed3yst5" path="res://Sprites/Arrows/CT11Uparrowhover.png" id="7_4jgvp"]
+
+[node name="Area 1" type="Node2D" unique_id=2015323806]
+script = ExtResource("1_f4gr2")
+
+[node name="Overlay ui" parent="." unique_id=957746747 instance=ExtResource("2_ptg4b")]
+
+[node name="Right Arrow" type="TextureButton" parent="." unique_id=1070398931]
+offset_left = 973.0
+offset_top = 492.0
+offset_right = 1114.0
+offset_bottom = 624.0
+texture_normal = ExtResource("4_4jgvp")
+texture_pressed = ExtResource("5_xgdg3")
+texture_hover = ExtResource("6_tytpm")
+metadata/_edit_use_anchors_ = true
+
+[node name="Up Arrow" type="TextureButton" parent="." unique_id=1462080151]
+offset_left = 188.0
+offset_top = 492.0
+offset_right = 329.0
+offset_bottom = 624.0
+texture_normal = ExtResource("5_nma8j")
+texture_pressed = ExtResource("6_ptg4b")
+texture_hover = ExtResource("7_4jgvp")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Right Arrow" to="." method="_on_right_arrow_pressed"]
+[connection signal="pressed" from="Up Arrow" to="." method="_on_up_arrow_pressed"]

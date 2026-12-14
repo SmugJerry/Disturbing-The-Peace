@@ -1,0 +1,171 @@
+[gd_scene format=4 uid="uid://b4xyjxj8uvdgw"]
+
+[ext_resource type="Script" uid="uid://dvhdd5qfjf7hl" path="res://Scenes/timbob.gd" id="1_kv70g"]
+[ext_resource type="Texture2D" uid="uid://cqag2mmail04d" path="res://Sprites/Timbobct11.png" id="2_vkxwo"]
+[ext_resource type="Texture2D" uid="uid://cs5by8ys722tm" path="res://Sprites/Timbobhoverct11.png" id="3_fom2m"]
+[ext_resource type="AudioStream" uid="uid://ic3cviodx7sn" path="res://Audio/punch sfx.wav" id="4_khg1n"]
+[ext_resource type="AudioStream" uid="uid://dx3gxlwekqbvo" path="res://Audio/tada.wav" id="7_5qela"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_vkxwo"]
+_data = PackedByteArray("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")
+size_override = Vector2(528, 414)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fom2m"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(0, 0, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_by5p6"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(132, 0, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_60b8b"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(264, 0, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_588x4"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(396, 0, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5qela"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(0, 138, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2i375"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(132, 138, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ar1jt"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(264, 138, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x2qto"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(396, 138, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_syeqv"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(0, 276, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kgxij"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(132, 276, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fokm1"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(264, 276, 132, 138)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bprl4"]
+atlas = SubResource("PortableCompressedTexture2D_vkxwo")
+region = Rect2(396, 276, 132, 138)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r2su3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fom2m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_by5p6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_60b8b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_588x4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5qela")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2i375")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ar1jt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2qto")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2qto")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2qto")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2qto")
+}],
+"loop": 0,
+"name": &"Fall down",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x2qto")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ar1jt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2i375")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_syeqv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kgxij")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fokm1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bprl4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fom2m")
+}],
+"loop": 0,
+"name": &"get up",
+"speed": 10.0
+}]
+
+[node name="Timbob" type="Node2D" unique_id=1798115980]
+script = ExtResource("1_kv70g")
+item_id = "timbob"
+
+[node name="timbob" type="TextureButton" parent="." unique_id=820885643]
+offset_right = 333.0
+offset_bottom = 282.0
+texture_normal = ExtResource("2_vkxwo")
+texture_hover = ExtResource("3_fom2m")
+
+[node name="benchbreaksfx" type="AudioStreamPlayer" parent="." unique_id=11852046]
+stream = ExtResource("4_khg1n")
+
+[node name="Timbobanimations" type="AnimatedSprite2D" parent="." unique_id=1855982406]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_r2su3")
+animation = &"get up"
+centered = false
+metadata/_aseprite_wizard_interface_config_ = {
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"embed_tex": true,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"scale": "1.0",
+"should_round_fps": true,
+"slice": "",
+"source": "res://Sprites/Timbobfallanimct11.aseprite",
+"source_uid": 3359977955699606377
+}
+metadata/_aseprite_wizard_source_file_hash_ = "58d9568fb49740b9dc34b0f5c581605a"
+
+[node name="Tadasfx" type="AudioStreamPlayer" parent="." unique_id=1734392561]
+stream = ExtResource("7_5qela")
+volume_db = 3.65
+
+[connection signal="pressed" from="timbob" to="." method="_on_timbob_pressed"]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://janbhvwqib2m"]
+
+[ext_resource type="Script" uid="uid://nggb4pta7wnx" path="res://Scripts/signal_manager.gd" id="1_bfmq8"]
+
+[node name="Signal Manager" type="Node2D" unique_id=561576736]
+script = ExtResource("1_bfmq8")

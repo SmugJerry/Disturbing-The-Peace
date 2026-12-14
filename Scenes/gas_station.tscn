@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://dhxlxc3kppkww"]
+
+[ext_resource type="Script" uid="uid://cscslotpf1sqg" path="res://Scenes/gas_station.gd" id="1_yxnmn"]
+[ext_resource type="PackedScene" uid="uid://brra1sedn0m0" path="res://Overlay.tscn" id="2_hmlfn"]
+[ext_resource type="PackedScene" uid="uid://cogkcm5njj7c4" path="res://Scenes/inventory_manager.tscn" id="2_kphnw"]
+[ext_resource type="Texture2D" uid="uid://bd3wqbckutsr5" path="res://Sprites/Backgrounds/gasstationbackgroundct11.png" id="2_x8suu"]
+[ext_resource type="Texture2D" uid="uid://bsucykfsk8drg" path="res://Sprites/Arrows/CT11Rightarrow.png" id="4_onphv"]
+[ext_resource type="Texture2D" uid="uid://d2c674gck1yeh" path="res://Sprites/Arrows/CT11Rightarrowpressed.png" id="5_7b8um"]
+[ext_resource type="Texture2D" uid="uid://dfmhsh60q3arp" path="res://Sprites/Arrows/CT11Rightarrowhover.png" id="6_kphnw"]
+[ext_resource type="PackedScene" uid="uid://b6l686ol1ec1g" path="res://Scenes/test_item.tscn" id="8_7b8um"]
+[ext_resource type="Texture2D" uid="uid://dlqh6xe5spdh7" path="res://Sprites/matchct11.png" id="9_20shr"]
+[ext_resource type="Script" uid="uid://5rcap54yrxqu" path="res://Scenes/gas_pump.gd" id="10_7b8um"]
+[ext_resource type="Texture2D" uid="uid://wc1e4t2chcbr" path="res://Sprites/matchhoverct11.png" id="10_qosik"]
+[ext_resource type="Texture2D" uid="uid://c1s5y0ouw23gs" path="res://Sprites/Arrows/CT11Uparrow.png" id="12_lmyrt"]
+[ext_resource type="Texture2D" uid="uid://fo5okvstq0w2" path="res://Sprites/Arrows/CT11Uparrowpressed.png" id="13_hmlfn"]
+[ext_resource type="Texture2D" uid="uid://b18m6yawnpw4f" path="res://Sprites/gascanspritect11.png" id="14_ug08j"]
+[ext_resource type="Texture2D" uid="uid://ch8pdfed3yst5" path="res://Sprites/Arrows/CT11Uparrowhover.png" id="14_x8suu"]
+[ext_resource type="Texture2D" uid="uid://ckp0lwktnvkky" path="res://Sprites/gascanhoverspritect11.png" id="15_xqym7"]
+[ext_resource type="PackedScene" uid="uid://b4xyjxj8uvdgw" path="res://Scenes/timbob.tscn" id="17_qj6xi"]
+[ext_resource type="PackedScene" uid="uid://cdwn10jh48kh8" path="res://Scenes/cargasstation.tscn" id="18_20shr"]
+
+[node name="Gas Station" type="Node2D" unique_id=1921953331]
+script = ExtResource("1_yxnmn")
+
+[node name="Gasstationbackgroundct11" type="Sprite2D" parent="." unique_id=1378309333]
+texture = ExtResource("2_x8suu")
+centered = false
+
+[node name="Overlay ui" parent="." unique_id=957746747 instance=ExtResource("2_hmlfn")]
+metadata/_edit_lock_ = true
+
+[node name="Inventory Manager" parent="." unique_id=135554558 instance=ExtResource("2_kphnw")]
+position = Vector2(71, 49)
+
+[node name="Right Arrow" type="TextureButton" parent="." unique_id=1714439149]
+offset_left = 966.0
+offset_top = 489.0
+offset_right = 1107.0
+offset_bottom = 621.0
+texture_normal = ExtResource("4_onphv")
+texture_pressed = ExtResource("5_7b8um")
+texture_hover = ExtResource("6_kphnw")
+metadata/_edit_use_anchors_ = true
+
+[node name="match" parent="." unique_id=1532747146 instance=ExtResource("8_7b8um")]
+modulate = Color(1, 0.19215687, 0, 1)
+offset_left = 953.0
+offset_top = 313.0
+offset_right = 1081.0
+offset_bottom = 468.0
+texture_normal = ExtResource("9_20shr")
+texture_hover = ExtResource("10_qosik")
+script = ExtResource("10_7b8um")
+item_name = "Match"
+item_id = "match"
+
+[node name="Gas can" parent="." unique_id=544895440 instance=ExtResource("8_7b8um")]
+offset_left = 522.0
+offset_top = 265.0
+offset_right = 681.0
+offset_bottom = 420.0
+texture_normal = ExtResource("14_ug08j")
+texture_hover = ExtResource("15_xqym7")
+script = ExtResource("10_7b8um")
+item_name = "Gas can"
+item_id = "gas_can"
+
+[node name="Up Arrow" type="TextureButton" parent="." unique_id=662849299]
+offset_left = 182.0
+offset_top = 489.0
+offset_right = 323.0
+offset_bottom = 621.0
+texture_normal = ExtResource("12_lmyrt")
+texture_pressed = ExtResource("13_hmlfn")
+texture_hover = ExtResource("14_x8suu")
+metadata/_edit_use_anchors_ = true
+
+[node name="Timbob" parent="." unique_id=1798115980 instance=ExtResource("17_qj6xi")]
+position = Vector2(926, 102)
+
+[node name="Car" parent="." unique_id=1437733752 instance=ExtResource("18_20shr")]
+position = Vector2(628, 102)
+
+[connection signal="pressed" from="Right Arrow" to="." method="_on_right_arrow_pressed"]
+[connection signal="pressed" from="Up Arrow" to="." method="_on_up_arrow_pressed"]

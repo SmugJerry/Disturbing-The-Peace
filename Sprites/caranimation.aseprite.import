@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://b10gjpnme0diq"
+path="res://.godot/imported/caranimation.aseprite-d1ec12a6dd4c339d8ccf943a4511f954.res"
+
+[deps]
+
+source_file="res://Sprites/caranimation.aseprite"
+dest_files=["res://.godot/imported/caranimation.aseprite-d1ec12a6dd4c339d8ccf943a4511f954.res"]
+
+[params]
+

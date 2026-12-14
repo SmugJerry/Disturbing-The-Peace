@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bpyqn5613506f"]
+
+[ext_resource type="Script" uid="uid://ckrab3hrrol4e" path="res://chaos_meter.gd" id="1_coblc"]
+[ext_resource type="PackedScene" uid="uid://janbhvwqib2m" path="res://Scenes/signal_manager.tscn" id="2_a53td"]
+
+[node name="Chaos meter" type="Node2D" unique_id=829553911]
+script = ExtResource("1_coblc")
+
+[node name="Signal Manager" parent="." unique_id=561576736 instance=ExtResource("2_a53td")]
+position = Vector2(-77, 267)
+
+[connection signal="action_completed" from="Signal Manager" to="." method="_on_signal_manager_action_completed"]

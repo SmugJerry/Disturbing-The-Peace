@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://c5gntew8cb14p"]
+
+[ext_resource type="Script" uid="uid://brfmj82l4xbtg" path="res://trash_can.gd" id="1_cg8ku"]
+[ext_resource type="Texture2D" uid="uid://d1ayh1o5s1g8h" path="res://Sprites/Trash can/Trashcanspritectr11.png" id="2_gxyew"]
+[ext_resource type="Texture2D" uid="uid://u50lsae5yr2u" path="res://Sprites/Trash can/Trashcanhoverspritectr11.png" id="3_hgxtm"]
+[ext_resource type="Texture2D" uid="uid://j7ijxjv16u8g" path="res://Sprites/Trash can/Trashcandeadctr11.png" id="4_hgxtm"]
+[ext_resource type="AudioStream" uid="uid://brej4vf5ftq1o" path="res://Audio/freesound_community-trash-can-falling-41919.mp3" id="5_kapng"]
+
+[node name="Trash can" type="Node2D" unique_id=1805022352]
+script = ExtResource("1_cg8ku")
+item_id = "Trash can"
+
+[node name="Trash can" type="TextureButton" parent="." unique_id=975850086]
+offset_left = 4.0
+offset_top = -2.0
+offset_right = 210.0
+offset_bottom = 233.0
+texture_hover = ExtResource("3_hgxtm")
+
+[node name="Trashcandead" type="Sprite2D" parent="." unique_id=1917527626]
+position = Vector2(218, 187)
+texture = ExtResource("4_hgxtm")
+
+[node name="Trashcanspritectr11" type="Sprite2D" parent="." unique_id=1609001535]
+position = Vector2(4, -2)
+texture = ExtResource("2_gxyew")
+centered = false
+
+[node name="Trashcanfallingsfx" type="AudioStreamPlayer" parent="." unique_id=690183951]
+stream = ExtResource("5_kapng")
+
+[connection signal="pressed" from="Trash can" to="." method="_on_trash_can_pressed"]

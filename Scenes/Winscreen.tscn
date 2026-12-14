@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://3pngdyq2xl2h"]
+
+[ext_resource type="Script" uid="uid://c5gdp2clq3hbr" path="res://Scenes/winscreen.gd" id="1_fc8xd"]
+[ext_resource type="Texture2D" uid="uid://bnwvccx1en3th" path="res://Sprites/meme-pictures-t5i9qfiats5iylyv.jpg" id="1_fod7f"]
+[ext_resource type="AudioStream" uid="uid://bk105ak6a2cti" path="res://Audio/Kids Cheering - Sound Effect (HD).mp3" id="3_everd"]
+[ext_resource type="Texture2D" uid="uid://bwe00s7hfkqbx" path="res://Sprites/youwonct11.png" id="4_everd"]
+
+[node name="Node2D" type="Node2D" unique_id=593649327]
+script = ExtResource("1_fc8xd")
+
+[node name="tuff" type="Sprite2D" parent="." unique_id=1484744701]
+position = Vector2(580, 325.50003)
+scale = Vector2(1.3488373, 1.1361257)
+texture = ExtResource("1_fod7f")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=272283068]
+stream = ExtResource("3_everd")
+autoplay = true
+
+[node name="Youwonct11" type="Sprite2D" parent="." unique_id=330281839]
+position = Vector2(1054, 226)
+texture = ExtResource("4_everd")

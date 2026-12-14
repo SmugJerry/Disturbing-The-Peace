@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dfhryoglccpvs"]
+
+[ext_resource type="Script" uid="uid://cij2wr60o2co2" path="res://Scripts/main_menu.gd" id="1_c4tk2"]
+
+[node name="Main Menu" type="Node2D" unique_id=2054554123]
+script = ExtResource("1_c4tk2")
+
+[node name="Play" type="Button" parent="." unique_id=30721593]
+offset_left = 418.0
+offset_top = 98.0
+offset_right = 759.0
+offset_bottom = 296.0
+text = "Play
+"
+
+[node name="Quit" type="Button" parent="." unique_id=1406861696]
+offset_left = 461.0
+offset_top = 361.0
+offset_right = 709.0
+offset_bottom = 513.0
+text = "Quit
+"
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]

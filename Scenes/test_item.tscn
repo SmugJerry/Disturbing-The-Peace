@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b6l686ol1ec1g"]
+
+[ext_resource type="Script" uid="uid://b6e44vumml5ig" path="res://Scenes/ticket.gd" id="1_8ipk3"]
+
+[node name="Item interaction" type="TextureButton" unique_id=1532747146]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_8ipk3")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

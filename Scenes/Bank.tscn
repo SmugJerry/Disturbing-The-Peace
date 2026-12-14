@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://brpf0xyl7bsa7"]
+
+[ext_resource type="Texture2D" uid="uid://dufx413065pja" path="res://Sprites/Arrows/CT11Downarrow.png" id="1_00sf7"]
+[ext_resource type="Script" uid="uid://bsjeuxhqo8o6f" path="res://Scenes/bank.gd" id="1_hy13d"]
+[ext_resource type="Texture2D" uid="uid://71iqqmfq61ue" path="res://Sprites/Arrows/CT11Downarrowpressed.png" id="2_hy13d"]
+[ext_resource type="PackedScene" uid="uid://brra1sedn0m0" path="res://Overlay.tscn" id="2_lqu6m"]
+[ext_resource type="Texture2D" uid="uid://kf85nyfdnjpl" path="res://Sprites/Arrows/CT11Downarrowhover.png" id="3_ritoe"]
+[ext_resource type="Texture2D" uid="uid://bsucykfsk8drg" path="res://Sprites/Arrows/CT11Rightarrow.png" id="5_falll"]
+[ext_resource type="Texture2D" uid="uid://d2c674gck1yeh" path="res://Sprites/Arrows/CT11Rightarrowpressed.png" id="6_lqu6m"]
+[ext_resource type="Texture2D" uid="uid://dfmhsh60q3arp" path="res://Sprites/Arrows/CT11Rightarrowhover.png" id="7_q0ove"]
+
+[node name="Bank" type="Node2D" unique_id=1329411723]
+script = ExtResource("1_hy13d")
+
+[node name="Overlay ui" parent="." unique_id=957746747 instance=ExtResource("2_lqu6m")]
+
+[node name="Down Arrow" type="TextureButton" parent="." unique_id=1127561157]
+offset_left = 195.0
+offset_top = 497.0
+offset_right = 336.0
+offset_bottom = 629.0
+texture_normal = ExtResource("1_00sf7")
+texture_pressed = ExtResource("2_hy13d")
+texture_hover = ExtResource("3_ritoe")
+
+[node name="Right Arrow" type="TextureButton" parent="." unique_id=446453942]
+offset_left = 979.0
+offset_top = 497.0
+offset_right = 1120.0
+offset_bottom = 629.0
+texture_normal = ExtResource("5_falll")
+texture_pressed = ExtResource("6_lqu6m")
+texture_hover = ExtResource("7_q0ove")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Down Arrow" to="." method="_on_down_arrow_pressed"]
+[connection signal="pressed" from="Right Arrow" to="." method="_on_right_arrow_pressed"]

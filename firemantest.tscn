@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dwvx3i2srhq7x"]
+
+[ext_resource type="Texture2D" uid="uid://bfd4pgtlebu5k" path="res://icon.svg" id="1_c6har"]
+[ext_resource type="Script" uid="uid://dm45jmkakdtbg" path="res://firemantest.gd" id="2_c6har"]
+
+[node name="Fireman" type="TextureButton" unique_id=1906375928]
+texture_normal = ExtResource("1_c6har")
+script = ExtResource("2_c6har")
+item_id = "fireman"
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

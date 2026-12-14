@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://c3grfhb663r4p"]
+
+[ext_resource type="PackedScene" uid="uid://brra1sedn0m0" path="res://Overlay.tscn" id="1_gxu5e"]
+[ext_resource type="Texture2D" uid="uid://bcelsu55rcbri" path="res://Sprites/Backgrounds/firestationbackgroundctr11.png" id="1_tgfd3"]
+[ext_resource type="Script" uid="uid://c65msdhjxtjeh" path="res://Scenes/fire_station_area.gd" id="1_v765c"]
+[ext_resource type="Texture2D" uid="uid://cnpv3e52omk31" path="res://Sprites/Arrows/CT11Leftarrow.png" id="4_cm6qt"]
+[ext_resource type="Texture2D" uid="uid://crxppj7wyx7h1" path="res://Sprites/Arrows/CT11Leftarrowpressed.png" id="5_56mc0"]
+[ext_resource type="Texture2D" uid="uid://cfhwxdu53ag5u" path="res://Sprites/Arrows/CT11Leftarrowhover.png" id="6_rviru"]
+[ext_resource type="Texture2D" uid="uid://dufx413065pja" path="res://Sprites/Arrows/CT11Downarrow.png" id="7_v765c"]
+[ext_resource type="Texture2D" uid="uid://71iqqmfq61ue" path="res://Sprites/Arrows/CT11Downarrowpressed.png" id="8_cm6qt"]
+[ext_resource type="Texture2D" uid="uid://kf85nyfdnjpl" path="res://Sprites/Arrows/CT11Downarrowhover.png" id="9_56mc0"]
+[ext_resource type="PackedScene" uid="uid://dwvx3i2srhq7x" path="res://firemantest.tscn" id="10_cm6qt"]
+[ext_resource type="Texture2D" uid="uid://t4klqge7cbe7" path="res://Sprites/firemanspritect11.png" id="11_000gs"]
+[ext_resource type="Texture2D" uid="uid://cjl5syo0e6hiv" path="res://Sprites/dialogue/firemandialogue5.png" id="11_ddml6"]
+[ext_resource type="Texture2D" uid="uid://hotxbljhbjgo" path="res://Sprites/dialogue/firemandialogue4.png" id="11_x72ot"]
+[ext_resource type="Texture2D" uid="uid://clmyun7r33gvn" path="res://Sprites/firemanhoverspritect11.png" id="12_ln8fj"]
+[ext_resource type="Texture2D" uid="uid://b2wndts5vpx88" path="res://Sprites/dialogue/firemandialogue1.png" id="12_x72ot"]
+[ext_resource type="Texture2D" uid="uid://c4xqylqskpvvu" path="res://Sprites/dialogue/firemandialogue2.png" id="13_66dx2"]
+[ext_resource type="Texture2D" uid="uid://bt5myxs8w6ow6" path="res://Sprites/dialogue/firemandialogue3.png" id="14_q50hs"]
+[ext_resource type="Texture2D" uid="uid://dyoa14m6y416d" path="res://Sprites/firemanshockedspritect11.png" id="18_f1t02"]
+
+[node name="Fire station" type="Node2D" unique_id=77889335]
+script = ExtResource("1_v765c")
+
+[node name="Firestationbackgroundctr11" type="Sprite2D" parent="." unique_id=2057882746]
+position = Vector2(576, 324)
+texture = ExtResource("1_tgfd3")
+
+[node name="Overlay ui" parent="." unique_id=957746747 instance=ExtResource("1_gxu5e")]
+
+[node name="Left Arrow" type="TextureButton" parent="." unique_id=63423812]
+offset_left = 192.0
+offset_top = 488.0
+offset_right = 333.0
+offset_bottom = 620.0
+texture_normal = ExtResource("4_cm6qt")
+texture_pressed = ExtResource("5_56mc0")
+texture_hover = ExtResource("6_rviru")
+metadata/_edit_use_anchors_ = true
+
+[node name="Down Arrow" type="TextureButton" parent="." unique_id=2144696604]
+offset_left = 1000.0
+offset_top = 504.0
+offset_right = 1141.0
+offset_bottom = 636.0
+texture_normal = ExtResource("7_v765c")
+texture_pressed = ExtResource("8_cm6qt")
+texture_hover = ExtResource("9_56mc0")
+
+[node name="Fireman" parent="." unique_id=1906375928 instance=ExtResource("10_cm6qt")]
+offset_left = 372.0
+offset_top = 121.0
+offset_right = 623.0
+offset_bottom = 442.0
+texture_normal = ExtResource("11_000gs")
+texture_hover = ExtResource("12_ln8fj")
+
+[node name="Firemandialogue4" type="Sprite2D" parent="." unique_id=1023427835]
+position = Vector2(299, 184)
+texture = ExtResource("11_x72ot")
+
+[node name="Firemandialogue1" type="Sprite2D" parent="." unique_id=145229410]
+position = Vector2(300, 184)
+texture = ExtResource("12_x72ot")
+
+[node name="Firemandialogue2" type="Sprite2D" parent="." unique_id=192680927]
+position = Vector2(300, 185)
+texture = ExtResource("13_66dx2")
+
+[node name="Firemandialogue3" type="Sprite2D" parent="." unique_id=99731304]
+position = Vector2(351, 189)
+texture = ExtResource("14_q50hs")
+
+[node name="Firemandialogue5" type="Sprite2D" parent="." unique_id=273014195]
+position = Vector2(299, 184)
+texture = ExtResource("11_ddml6")
+
+[node name="Firemanshockedsprite" type="Sprite2D" parent="." unique_id=736976500]
+position = Vector2(372, 121)
+texture = ExtResource("18_f1t02")
+centered = false
+
+[connection signal="pressed" from="Left Arrow" to="." method="_on_left_arrow_pressed"]
+[connection signal="pressed" from="Down Arrow" to="." method="_on_down_arrow_pressed"]

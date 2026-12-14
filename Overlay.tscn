@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://brra1sedn0m0"]
+
+[ext_resource type="Texture2D" uid="uid://oe4snib7c6wo" path="res://Sprites/overlayforct11.png" id="1_3wb2t"]
+
+[node name="Overlay ui" type="Control" unique_id=957746747]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Overlayforct11" type="Sprite2D" parent="." unique_id=1991132388]
+position = Vector2(576, 324)
+texture = ExtResource("1_3wb2t")

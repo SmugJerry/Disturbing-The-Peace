@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c1jbjdktqgbua"]
+
+[ext_resource type="Texture2D" uid="uid://db32j3qgq5m7k" path="res://babyphimage.png" id="1_gmign"]
+[ext_resource type="Script" uid="uid://cgepitid4t0ev" path="res://Scenes/babytest.gd" id="2_kj0ss"]
+
+[node name="Baby" type="TextureButton" unique_id=1906375928]
+texture_normal = ExtResource("1_gmign")
+script = ExtResource("2_kj0ss")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

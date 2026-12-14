@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.noop"
+type="PackedDataContainer"
+uid="uid://ks4ubrcv0tf2"
+path="res://.godot/imported/townhallburning.aseprite-0ba3c556c67750f17f6fdbb51d2f2dcf.res"
+
+[deps]
+
+source_file="res://Sprites/townhallburning.aseprite"
+dest_files=["res://.godot/imported/townhallburning.aseprite-0ba3c556c67750f17f6fdbb51d2f2dcf.res"]
+
+[params]
+

@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://dpf1tg3n6ff3b"]
+
+[ext_resource type="Texture2D" uid="uid://cnpv3e52omk31" path="res://Sprites/Arrows/CT11Leftarrow.png" id="1_4mkn7"]
+[ext_resource type="Script" uid="uid://c8qvkccovwfrg" path="res://Scenes/park.gd" id="1_b0jfa"]
+[ext_resource type="PackedScene" uid="uid://brra1sedn0m0" path="res://Overlay.tscn" id="2_btlby"]
+[ext_resource type="Texture2D" uid="uid://cpl3gnveq5pmx" path="res://Sprites/Backgrounds/parkbackgroundctr11.png" id="2_py8tu"]
+[ext_resource type="Texture2D" uid="uid://crxppj7wyx7h1" path="res://Sprites/Arrows/CT11Leftarrowpressed.png" id="3_8q1ug"]
+[ext_resource type="Texture2D" uid="uid://cfhwxdu53ag5u" path="res://Sprites/Arrows/CT11Leftarrowhover.png" id="4_r7mpp"]
+[ext_resource type="Texture2D" uid="uid://c1s5y0ouw23gs" path="res://Sprites/Arrows/CT11Uparrow.png" id="5_dn1y2"]
+[ext_resource type="Texture2D" uid="uid://fo5okvstq0w2" path="res://Sprites/Arrows/CT11Uparrowpressed.png" id="6_btlby"]
+[ext_resource type="Texture2D" uid="uid://ch8pdfed3yst5" path="res://Sprites/Arrows/CT11Uparrowhover.png" id="7_py8tu"]
+[ext_resource type="PackedScene" uid="uid://b6l686ol1ec1g" path="res://Scenes/test_item.tscn" id="8_8d2vf"]
+[ext_resource type="PackedScene" uid="uid://cogkcm5njj7c4" path="res://Scenes/inventory_manager.tscn" id="9_xrl0m"]
+[ext_resource type="Texture2D" uid="uid://c6prg5p86cbnd" path="res://Sprites/ticketct11.png" id="11_ns6kx"]
+[ext_resource type="PackedScene" uid="uid://bpyqn5613506f" path="res://Scenes/chaos_meter.tscn" id="12_ierl3"]
+[ext_resource type="Texture2D" uid="uid://b0jrn6sixu42u" path="res://Sprites/tickethoverct11.png" id="12_v3hwo"]
+[ext_resource type="PackedScene" uid="uid://janbhvwqib2m" path="res://Scenes/signal_manager.tscn" id="13_32of6"]
+[ext_resource type="PackedScene" uid="uid://c5gntew8cb14p" path="res://Trash can.tscn" id="15_dn1y2"]
+[ext_resource type="PackedScene" uid="uid://crk3ntplov1vc" path="res://Scenes/bench.tscn" id="16_btlby"]
+[ext_resource type="Texture2D" uid="uid://erxigjxqwagi" path="res://Sprites/dialogue/Yougotticketdialogue.png" id="17_py8tu"]
+[ext_resource type="Texture2D" uid="uid://ddpyrn48laxhs" path="res://Sprites/dialogue/treatforcommunitydialogue.png" id="18_a7q88"]
+
+[node name="Park" type="Node2D" unique_id=1205703305]
+script = ExtResource("1_b0jfa")
+
+[node name="Parkbackgroundctr11" type="Sprite2D" parent="." unique_id=1450435141]
+position = Vector2(576, 324)
+texture = ExtResource("2_py8tu")
+
+[node name="Control" parent="." unique_id=957746747 instance=ExtResource("2_btlby")]
+
+[node name="Left Arrow" type="TextureButton" parent="." unique_id=755572831]
+offset_left = 192.0
+offset_top = 488.0
+offset_right = 333.0
+offset_bottom = 620.0
+texture_normal = ExtResource("1_4mkn7")
+texture_pressed = ExtResource("3_8q1ug")
+texture_hover = ExtResource("4_r7mpp")
+metadata/_edit_use_anchors_ = true
+
+[node name="Up Arrow" type="TextureButton" parent="." unique_id=1913502444]
+offset_left = 989.0
+offset_top = 488.0
+offset_right = 1130.0
+offset_bottom = 620.0
+texture_normal = ExtResource("5_dn1y2")
+texture_pressed = ExtResource("6_btlby")
+texture_hover = ExtResource("7_py8tu")
+metadata/_edit_use_anchors_ = true
+
+[node name="Ticket" parent="." unique_id=1273548183 instance=ExtResource("8_8d2vf")]
+modulate = Color(1, 1, 0.4392157, 1)
+offset_left = 818.0
+offset_top = 231.0
+offset_right = 946.0
+offset_bottom = 359.0
+texture_normal = ExtResource("11_ns6kx")
+texture_hover = ExtResource("12_v3hwo")
+item_name = "Ticket"
+item_id = "town_ticket"
+
+[node name="Inventory Manager" parent="." unique_id=135554558 instance=ExtResource("9_xrl0m")]
+position = Vector2(606, 552)
+scale = Vector2(6, 6)
+
+[node name="Chaos meter" parent="." unique_id=829553911 instance=ExtResource("12_ierl3")]
+position = Vector2(565, 173)
+
+[node name="Signal Manager" parent="." unique_id=561576736 instance=ExtResource("13_32of6")]
+position = Vector2(159, 468)
+
+[node name="Trash can" parent="." unique_id=1805022352 instance=ExtResource("15_dn1y2")]
+position = Vector2(587, 202)
+item_id = "town_trash"
+
+[node name="Bench" parent="." unique_id=571923986 instance=ExtResource("16_btlby")]
+position = Vector2(308, 173)
+
+[node name="Yougotticketdialogue" type="Sprite2D" parent="." unique_id=1371099456]
+position = Vector2(894, 151)
+texture = ExtResource("17_py8tu")
+
+[node name="Treatforcommunitydialogue" type="Sprite2D" parent="." unique_id=340389993]
+position = Vector2(895, 147)
+texture = ExtResource("18_a7q88")
+
+[connection signal="pressed" from="Left Arrow" to="." method="_on_left_arrow_pressed"]
+[connection signal="pressed" from="Up Arrow" to="." method="_on_up_arrow_pressed"]
+[connection signal="trash_can_interacted_with" from="Trash can" to="Ticket" method="_on_trash_can_trash_can_interacted_with"]
